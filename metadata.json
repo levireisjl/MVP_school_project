@@ -1,0 +1,8 @@
+{
+  "name": "EduConnect - Unified Student Communication",
+  "description": "A comprehensive student communication platform designed to replace GroupMe and Remind, featuring class channels, club management, and administrative moderation tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
